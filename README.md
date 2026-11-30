@@ -1,16 +1,13 @@
-## Hi there 👋
+# 你好，我是 DDDelicious
 
-<!--
-**DDDelicious/DDDelicious** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+这里记录我的课内课外学习历程，整理遇到的问题、
+解决思路和实践中的收获。
 
-Here are some ideas to get you started:
+## 记录内容
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 课程学习：知识整理、实验与课程项目
+- 算法竞赛：解题思路、算法实现与复盘
+- 科研探索：文献阅读、研究思路与实验记录
+- 项目实践：把想法做成可以运行的小工具
+
+希望通过持续学习和实践，逐步积累自己的知识与作品。
