@@ -11,3 +11,9 @@
 - 项目实践：把想法做成可以运行的小工具
 
 希望通过持续学习和实践，逐步积累自己的知识与作品。
+
+## Project work & freelance enquiries
+
+I work on practical Python tools for data processing, file conversion and business automation. I also offer small, clearly scoped freelance projects, including Excel/CSV data cleaning, Python automation, and reporting dashboards.
+
+For project-related enquiries, see my [Fiverr profile](https://www.fiverr.com/zhangh25). Public repositories here document my learning and independent project work.
